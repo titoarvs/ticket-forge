@@ -188,6 +188,8 @@ A shared server needs these settings:
 | `AI_PROVIDER`, `AI_API_KEY`, `AI_MODEL` | Your AI API, unless you set it in Administration → AI |
 
 **On Vercel:** import the repository, add the settings under **Settings → Environment Variables**, and deploy.
+Vercel builds only commits whose message contains `--build` (for example `git commit -m "fix: login --build"`); the rest are
+skipped by [scripts/vercel-ignore-build.sh](scripts/vercel-ignore-build.sh).
 Claude Code and local folders aren't available there, so code jobs use your AI API and test runs use GitHub Actions.
 
 **On your own server:** follow steps 1 to 5 above, keep `npm start` running with a process manager, and put an HTTPS
