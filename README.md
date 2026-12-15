@@ -58,14 +58,12 @@ This takes about five minutes.
 ### Step 2: get the code
 
 ```bash
-git clone https://github.com/titoarvs/automated-tickets.git
+git clone https://github.com/titoarvs/ticket-forge.git
 ```
 
 ```bash
-cd automated-tickets
+cd ticket-forge
 ```
-
-While the repository is private, your GitHub account needs access to it before you can clone it.
 
 ### Step 3: install the dependencies
 
@@ -190,6 +188,8 @@ A shared server needs these settings:
 | `AI_PROVIDER`, `AI_API_KEY`, `AI_MODEL` | Your AI API, unless you set it in Administration → AI |
 
 **On Vercel:** import the repository, add the settings under **Settings → Environment Variables**, and deploy.
+Vercel builds only commits whose message contains `--build` (for example `git commit -m "fix: login --build"`); the rest are
+skipped by [scripts/vercel-ignore-build.sh](scripts/vercel-ignore-build.sh).
 Claude Code and local folders aren't available there, so code jobs use your AI API and test runs use GitHub Actions.
 
 **On your own server:** follow steps 1 to 5 above, keep `npm start` running with a process manager, and put an HTTPS
@@ -247,8 +247,8 @@ To update an existing copy, run `git pull`, then repeat steps 3 and 5.
 ## Contributing
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md), then open an
-[issue](https://github.com/titoarvs/automated-tickets/issues) or a
-[pull request](https://github.com/titoarvs/automated-tickets/pulls).
+[issue](https://github.com/titoarvs/ticket-forge/issues) or a
+[pull request](https://github.com/titoarvs/ticket-forge/pulls).
 
 ## License
 

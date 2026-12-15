@@ -91,9 +91,6 @@ export const I = {
   down: s('<path d="M4 6l4 4 4-4"/>'),
   warn: s('<path d="M8 2l6.5 11.5h-13z"/><path d="M8 6.5v3M8 11.5v.2"/>'),
   check: s('<path d="M3 8.5l3 3 7-7"/>'),
-  office: s(
-    '<rect x="1.8" y="2.5" width="12.4" height="11" rx="1.5"/><path d="M1.8 7.5h5v6M9.5 2.5v4h4.7M9.5 10h4.7"/>',
-  ),
   grid: s('<rect x="2" y="2" width="12" height="12" rx="2"/><path d="M2 6h12M6 6v8"/>'),
   database: s(
     '<ellipse cx="8" cy="3.6" rx="5.2" ry="1.9"/><path d="M2.8 3.6v8.8c0 1 2.3 1.9 5.2 1.9s5.2-.9 5.2-1.9V3.6"/><path d="M2.8 8c0 1 2.3 1.9 5.2 1.9s5.2-.9 5.2-1.9"/>',
@@ -113,6 +110,9 @@ export const I = {
   ),
   pr: s(
     '<circle cx="4" cy="3.5" r="1.6"/><circle cx="4" cy="12.5" r="1.6"/><circle cx="12" cy="12.5" r="1.6"/><path d="M4 5.1v5.8M12 10.9V6.5a2 2 0 00-2-2H7.5M9 3l-1.5 1.5L9 6"/>',
+  ),
+  branch: s(
+    '<circle cx="4.5" cy="3.5" r="1.6"/><circle cx="4.5" cy="12.5" r="1.6"/><circle cx="11.5" cy="4.5" r="1.6"/><path d="M4.5 5.1v5.8M11.5 6.1c0 3.2-7 2.4-7 4.8"/>',
   ),
   pencil: s('<path d="M10.5 2.5l3 3L6 13H3v-3z"/>'),
   play: '<svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M5 3.2v9.6c0 .4.5.7.8.4l7-4.8c.3-.2.3-.6 0-.8l-7-4.8c-.3-.3-.8 0-.8.4z"/></svg>',
